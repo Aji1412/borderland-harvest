@@ -1,0 +1,33 @@
+{
+  "project": "Koperasi Perbatasan (Borderland Harvest)",
+  "archetype": "atelier-borderland",
+  "wcag_min_contrast": "4.5:1",
+  "colors": {
+    "canvas_bg": "#18141A",
+    "surface_panel": "#241E27",
+    "surface_elevated": "#312835",
+    "border_subtle": "#4D4054",
+    "text_primary": "#F4ECD8",
+    "text_secondary": "#C9BEA6",
+    "accent_ember": "#D98A36",
+    "accent_gold": "#F2C438",
+    "semantic_trust": "#4E9A65",
+    "semantic_water": "#40A8E8",
+    "semantic_danger": "#C94A4A",
+    "semantic_mood": "#D67B5A"
+  },
+  "typography": {
+    "reference_resolution": "1920x1080",
+    "h1_px": 26,
+    "h2_px": 20,
+    "body_px": 16,
+    "caption_px": 13,
+    "max_modal_sentences": 3
+  },
+  "ui_states_covered": [
+    "happy",
+    "empty",
+    "loading",
+    "error"
+  ]
+}

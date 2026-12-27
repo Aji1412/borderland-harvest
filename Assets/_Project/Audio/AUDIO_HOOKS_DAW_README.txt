@@ -1,0 +1,9 @@
+MANUAL DAW AUDIO PLACEHOLDER FOLDER (Fairy Tail Rule: Zero AI Final Audio)
+Drop Bos's 48kHz/24-bit WAV stems here and bind them to GameEvents.OnAudioHook(string id):
+- SFX_HYBRID_POP
+- SFX_GATE_BELL
+- SFX_DISASTER_WARN
+- SFX_CROP_CRITICAL
+- SFX_DEAL_ACCEPT
+- SFX_DEAL_REJECT
+- SFX_WORKER_RESIGN
